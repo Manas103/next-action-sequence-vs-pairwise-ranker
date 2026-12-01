@@ -1,0 +1,24 @@
+{
+  "headline": {
+    "matched_training_flops": 26011238400000.0,
+    "sequence": {
+      "d_model": 64,
+      "n_layers": 2,
+      "n_heads": 4,
+      "seq_len": 50,
+      "n_steps": 3000,
+      "flops_per_step": 8670412800.0,
+      "ndcg_at_10": 0.5077388955281363,
+      "wall_seconds": 25.56154203414917
+    },
+    "two_tower": {
+      "d_model": 64,
+      "n_steps": 343636,
+      "flops_per_step": 75694080.0,
+      "ndcg_at_10": 0.529445487832938,
+      "wall_seconds": 1216.687341928482
+    },
+    "ndcg_point_gain_sequence_over_two_tower": -2.17
+  },
+  "width_vs_length_sweep": null
+}

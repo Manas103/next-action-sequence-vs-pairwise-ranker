@@ -1,0 +1,133 @@
+{
+  "headline": {
+    "matched_training_flops": 3468165120000.0,
+    "sequence": {
+      "d_model": 64,
+      "n_layers": 2,
+      "n_heads": 4,
+      "seq_len": 50,
+      "n_steps": 400,
+      "flops_per_step": 8670412800.0,
+      "ndcg_at_10": 0.27705669029600744,
+      "wall_seconds": 6.879080295562744
+    },
+    "two_tower": {
+      "d_model": 64,
+      "n_steps": 45818,
+      "flops_per_step": 75694080.0,
+      "ndcg_at_10": 0.5305638700217751,
+      "wall_seconds": 187.14051604270935
+    },
+    "ndcg_point_gain_sequence_over_two_tower": -25.35
+  },
+  "width_vs_length_sweep": {
+    "target_budgets": [
+      489553920.0,
+      979107840.0,
+      1958215680.0,
+      3916431360.0,
+      7832862720.0,
+      15665725440.0
+    ],
+    "width_curve": [
+      {
+        "budget_point": 0,
+        "d_model": 24,
+        "seq_len": 20,
+        "n_steps": 250,
+        "actual_training_flops": 122388480000.0,
+        "ndcg_at_10": 0.1210253548723886
+      },
+      {
+        "budget_point": 1,
+        "d_model": 36,
+        "seq_len": 20,
+        "n_steps": 250,
+        "actual_training_flops": 269844480000.0,
+        "ndcg_at_10": 0.14590453930940658
+      },
+      {
+        "budget_point": 2,
+        "d_model": 48,
+        "seq_len": 20,
+        "n_steps": 250,
+        "actual_training_flops": 474808320000.0,
+        "ndcg_at_10": 0.17930145523770744
+      },
+      {
+        "budget_point": 3,
+        "d_model": 68,
+        "seq_len": 20,
+        "n_steps": 250,
+        "actual_training_flops": 944209920000.0,
+        "ndcg_at_10": 0.21265869193649836
+      },
+      {
+        "budget_point": 4,
+        "d_model": 100,
+        "seq_len": 20,
+        "n_steps": 250,
+        "actual_training_flops": 2027520000000.0,
+        "ndcg_at_10": 0.25229469771315205
+      },
+      {
+        "budget_point": 5,
+        "d_model": 140,
+        "seq_len": 20,
+        "n_steps": 250,
+        "actual_training_flops": 3956736000000.0,
+        "ndcg_at_10": 0.2912014196595435
+      }
+    ],
+    "length_curve": [
+      {
+        "budget_point": 0,
+        "d_model": 24,
+        "seq_len": 20,
+        "n_steps": 250,
+        "actual_training_flops": 122388480000.0,
+        "ndcg_at_10": 0.12592634036211328
+      },
+      {
+        "budget_point": 1,
+        "d_model": 24,
+        "seq_len": 38,
+        "n_steps": 250,
+        "actual_training_flops": 245145600000.0,
+        "ndcg_at_10": 0.12543514104861128
+      },
+      {
+        "budget_point": 2,
+        "d_model": 24,
+        "seq_len": 70,
+        "n_steps": 250,
+        "actual_training_flops": 492871680000.0,
+        "ndcg_at_10": 0.13728717049226646
+      },
+      {
+        "budget_point": 3,
+        "d_model": 24,
+        "seq_len": 122,
+        "n_steps": 250,
+        "actual_training_flops": 975937536000.0,
+        "ndcg_at_10": 0.12108075108783017
+      },
+      {
+        "budget_point": 4,
+        "d_model": 24,
+        "seq_len": 206,
+        "n_steps": 250,
+        "actual_training_flops": 1966841856000.0,
+        "ndcg_at_10": 0.1256357724792158
+      },
+      {
+        "budget_point": 5,
+        "d_model": 24,
+        "seq_len": 330,
+        "n_steps": 250,
+        "actual_training_flops": 3905003520000.0,
+        "ndcg_at_10": 0.1241606433906124
+      }
+    ]
+  }
+}

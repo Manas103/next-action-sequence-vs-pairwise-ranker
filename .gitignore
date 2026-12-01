@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+*.egg-info/
+
+# Regenerated from the real public MovieLens-25M ratings.csv (grouplens.org), licensed
+# for research use without redistribution; regenerate with:
+#   python scripts/prepare_data.py --ratings-csv <path to ml-25m>/ratings.csv --out data/movielens_seq.npz
+data/
